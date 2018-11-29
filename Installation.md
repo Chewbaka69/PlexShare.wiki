@@ -31,6 +31,43 @@ server {
     }
 }
 ```
+## Define env
+
+Define the env in Production can help you to hide some bug or some error.
+
+### Apache - Server Configuration
+
+1. Make sure your apache server configuration loads the extension mod_env
+2. Edit the httpd.conf file (or if you include virtual host configurations the desired virtual host config file) and add the following code.
+
+```apache
+// run this application in production mode
+SetEnv FUEL_ENV production
+```
+
+### Apache - User Configuration
+
+1. Make sure your apache server configuration loads the extension mod_env
+2. Create an .htaccess file in the /public directory of your application
+3. Edit the .htaccess file and add the following code.
+```apache
+// run this application in production mode
+SetEnv FUEL_ENV production
+```
+
+Note that enabling .htaccess will slow Apache down considerably. If possible, use a server configuration and disable the use of .htaccess!
+
+### Nginx
+
+Edit the desired file in /etc/nginx/sites-available and add the following code.
+
+```nginx
+# run this application in production mode
+location ~ \.php$ {
+    fastcgi_param FUEL_ENV production;
+}
+
+
 
 ## DataBase
 
