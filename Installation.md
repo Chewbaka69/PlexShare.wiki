@@ -31,9 +31,9 @@ server {
     }
 }
 ```
-## Define env
+## Define environment variable to Production
 
-Define the env in Production can help you to hide some bug or some error.
+Define the environment variable to Production can help you to hide some bugs or some errors.
 
 ### Apache - Server Configuration
 
