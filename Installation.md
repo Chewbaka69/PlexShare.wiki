@@ -1,5 +1,3 @@
-# Installation
-
 ## Get sources
 ```shell
 cd /var/www/
