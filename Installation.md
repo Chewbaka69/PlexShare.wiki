@@ -13,7 +13,7 @@ server {
 
     # make sure Nginx can write to these files
     access_log /var/log/nginx/plexshare_access.log;
-    error_log /var/log/nginx//plexshare_error.log;
+    error_log /var/log/nginx/plexshare_error.log;
     root /var/www/plexshare/public;
     # This is the default configuration that you can adapt it to your installation
 
