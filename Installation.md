@@ -1,5 +1,6 @@
 ## Get sources
 ```shell
+su www-data -s /bin/bash
 cd /var/www/
 git clone https://github.com/Chewbaka69/PlexShare.git plexshare
 cd plexshare
