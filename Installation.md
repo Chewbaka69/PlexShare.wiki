@@ -77,7 +77,7 @@ You need to create a database, its user and its password.
 ```
 Ex: Database: plexshare
 User: plexshare
-password: eraxelp
+password: erahsxelp
 ```
 
 ## Configuration of the application
