@@ -69,17 +69,16 @@ Edit the desired file in /etc/nginx/sites-available and add the following code.
 location ~ \.php$ {
     fastcgi_param FUEL_ENV production;
 }
+```
 
-
-
-## DataBase
+### DataBase
 
 You need to create a database, its user and its password.
 Ex: Database: plexshare
 User: plexshare
 password: eraxelp
 
-## Configuration of the application
+### Configuration of the application
 
 You need to go to this URL:
 http://yourdomain/install
