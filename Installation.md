@@ -2,6 +2,8 @@
 ```shell
 cd /var/www/
 git clone https://github.com/Chewbaka69/PlexShare.git plexshare
+cd plexshare
+php composer.phar update
 ```
 ## Conf Apache
 
