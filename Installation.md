@@ -74,9 +74,11 @@ location ~ \.php$ {
 ## DataBase
 
 You need to create a database, its user and its password.
+```
 Ex: Database: plexshare
 User: plexshare
 password: eraxelp
+```
 
 ## Configuration of the application
 
