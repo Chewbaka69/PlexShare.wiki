@@ -80,6 +80,20 @@ User: plexshare
 password: erahsxelp
 ```
 
+## Crontab
+
+You need to add some cron to the app work correctly:
+```
+crontab -u www-data -e
+```
+add this:
+
+```
+*/2  *  *  *  * php /var/www/plex/oil refine server:ping
+*/5  *  *  *  * php /var/www/plex/oil refine server:browseServers
+```
+
+
 ## Configuration of the application
 
 You need to go to this URL:
