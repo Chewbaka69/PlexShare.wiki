@@ -91,6 +91,7 @@ add this:
 ```
 */2  *  *  *  * php /var/www/plex/oil refine server:ping
 */5  *  *  *  * php /var/www/plex/oil refine server:browseServers
+0    *  *  *  * php /var/www/plex/oil refine server:checkNotFound
 ```
 
 
