@@ -9,7 +9,7 @@ docker-compose up -d plexshare
 
 In the file `docker-compose.yml` you can update or comment the line to open the port.
 
-# Installation Manuel
+# Installation Manual
 ## Get sources
 ```shell
 su www-data -s /bin/bash
