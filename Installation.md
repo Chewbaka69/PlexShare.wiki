@@ -1,3 +1,15 @@
+# Installation Docker
+## Using Docker
+```shell
+cd /home/chewbaka
+git clone https://github.com/Chewbaka69/PlexShare.git plexshare
+cd plexshare
+docker-compose up -d plexshare
+```
+
+In the file `docker-compose.yml` you can update or comment the line to open the port.
+
+# Installation Manuel
 ## Get sources
 ```shell
 su www-data -s /bin/bash
